@@ -21,7 +21,7 @@ jobs:
     name: Lint Dockerfile (hadolint)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Run hadolint
         uses: hadolint/hadolint-action@v3.3.0
@@ -36,7 +36,7 @@ jobs:
     name: Lint entrypoint (shellcheck)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Run shellcheck
         uses: ludeeus/action-shellcheck@2.0.0
@@ -51,7 +51,7 @@ jobs:
     name: Lint & template Helm chart
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
